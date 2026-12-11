@@ -25,6 +25,10 @@ Connect the existing `lumora-agent` Worker to this GitHub repository:
 
 Do not change the root directory for the separate Pages website project.
 
+After connecting GitHub, a new commit to `main` triggers the first build.
+The Worker name in Cloudflare must match `name` in `wrangler.jsonc`:
+`lumora-agent`.
+
 ## Endpoints
 
 - `GET /health` — public health status; does not call OpenAI.
