@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Premium websites and practical AI automation for ambitious small businesses.">
+<title>LUMORA — Digital experiences that make business move</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<div class="topline"><span class="dot"></span> DIGITAL STUDIO <span class="sep">/</span> WEB • AUTOMATION • CARE</div>
+<header class="nav wrap"><a class="wordmark" href="#"><span class="mark">✳</span><span data-brand>LUMORA</span></a><nav><a href="#services">Services</a><a href="#process">Process</a><a href="#contact" class="nav-cta">Start a project <span>↗</span></a></nav></header>
+<main>
+<section class="hero wrap">
+<div class="hero-copy"><p class="eyebrow">A MORE INTELLIGENT DIGITAL PRESENCE</p><h1>Make your business<br><em>impossible to ignore.</em></h1><p class="lede">Premium websites and practical automation that help ambitious businesses win trust, generate enquiries and spend less time on repetitive work.</p><div class="actions"><a class="btn primary" href="#contact">Start a project <span>↗</span></a><a class="text-link" href="#services">Explore what we do <span>↓</span></a></div><div class="proof"><span class="proof-icon">✦</span><span>Built around your business. Designed around your customers.</span></div></div>
+<div class="hero-art"><div class="orb"></div><div class="glass-card card-one"><span class="mini-label">DIGITAL EXPERIENCE</span><div class="bars"><i></i><i></i><i></i><i></i><i></i></div><b>Clearer. Faster. Better.</b><small>One connected customer journey.</small></div><div class="glass-card card-two"><span class="pulse"></span><div><b>Enquiry received</b><small>Ready for your team</small></div><span class="check">✓</span></div><div class="ring"></div><div class="art-caption">DESIGNED TO MOVE YOU FORWARD</div></div>
+</section>
+<section class="ticker"><div>STRATEGY <b>✳</b> DESIGN <b>✳</b> DEVELOPMENT <b>✳</b> AUTOMATION <b>✳</b> GROWTH <b>✳</b> STRATEGY <b>✳</b> DESIGN <b>✳</b> DEVELOPMENT <b>✳</b> AUTOMATION <b>✳</b></div></section>
+<section class="section wrap" id="services"><div class="section-head"><div><p class="eyebrow">WHAT WE DO</p><h2>Technology with<br><em>a business purpose.</em></h2></div><p class="section-intro">No bloated retainers or unnecessary complexity. Just the right digital tools, built to do a proper job.</p></div>
+<div class="service-grid"><article class="service"><div class="service-icon">↗</div><p class="eyebrow">01 / WEB</p><h3>Websites that<br>win confidence.</h3><p>Distinctive, responsive websites built to explain what you do, make you credible and turn visitors into enquiries.</p><ul><li>Business websites</li><li>Landing pages</li><li>Website redesigns</li></ul></article>
+<article class="service featured"><div class="service-icon">⌘</div><p class="eyebrow">02 / AUTOMATION</p><h3>Less admin.<br>More momentum.</h3><p>Connect the repetitive parts of your business so enquiries, handovers and everyday tasks move smoothly.</p><ul><li>Lead capture and routing</li><li>Follow-up workflows</li><li>AI-assisted admin</li></ul></article>
+<article class="service"><div class="service-icon">◷</div><p class="eyebrow">03 / CARE</p><h3>Keep getting<br>better.</h3><p>Ongoing support to keep your website current, secure and aligned with where your business is going.</p><ul><li>Content updates</li><li>Performance checks</li><li>Monthly improvements</li></ul></article></div></section>
+<section class="band"><div class="wrap band-inner"><div><p class="eyebrow">THE LUMORA APPROACH</p><h2>Good technology<br>should feel <em>effortless.</em></h2></div><p>We learn how your business works, identify what will make the biggest difference, then build a clear solution without making the process complicated.</p></div></section>
+<section class="section wrap" id="process"><div class="section-head"><div><p class="eyebrow">A CLEAR PROCESS</p><h2>From first idea<br><em>to live and working.</em></h2></div><p class="section-intro">You stay in control. We handle the detail and keep decisions simple.</p></div><div class="steps"><div><span>01</span><h3>Understand</h3><p>We learn about your business, customers and goals.</p></div><div><span>02</span><h3>Plan</h3><p>You receive a clear scope, timeline and fixed proposal.</p></div><div><span>03</span><h3>Build</h3><p>We design, develop and refine your solution with your feedback.</p></div><div><span>04</span><h3>Launch</h3><p>We test, get your approval and take it live.</p></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><em>something work.</em></h2><p>Tell us a little about your business. We'll come back with the best next step.</p></div><div class="contact-panel"><div class="panel-top"><span>START A CONVERSATION</span><span>↗</span></div><h3>Ready when you are.</h3><p>Share your project details and we'll take it from there.</p><a id="intake-link" class="btn light" href="mailto:YOUR_BUSINESS_EMAIL?subject=Website%20project%20enquiry">Tell us about your project <span>↗</span></a><small>Usually takes less than 2 minutes.</small></div></div></section>
+</main>
+<footer class="footer wrap"><a class="wordmark" href="#"><span class="mark">✳</span><span data-brand>LUMORA</span></a><span>Digital experiences that make business move.</span><span>© <span id="year"></span> <span data-brand>LUMORA</span></span></footer>
+<div class="notice" id="provisional-notice">Working brand concept — final name and contact details to be confirmed.</div>
+<script>
+const c=window.LUMORA_CONFIG||{};
+document.querySelectorAll("[data-brand]").forEach(e=>e.textContent=c.brandName||"LUMORA");
+document.getElementById("year").textContent=new Date().getFullYear();
+const link=document.getElementById("intake-link");
+if(c.intakeUrl && !c.intakeUrl.startsWith("YOUR_")) link.href=c.intakeUrl;
+else if(c.email && !c.email.startsWith("YOUR_")) link.href="mailto:"+c.email+"?subject=Website%20project%20enquiry";
+if(c.showProvisionalNotice===false) document.getElementById("provisional-notice").style.display="none";
+</script>
+</body></html>

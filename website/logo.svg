@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 110" role="img" aria-label="LUMORA provisional logo">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#6D8DFF"/><stop offset="1" stop-color="#9EDBEB"/></linearGradient></defs>
+<rect width="480" height="110" rx="18" fill="#101827"/>
+<g transform="translate(26 22)" fill="none" stroke="url(#g)" stroke-width="5">
+<path d="M0 33h38M19 14v38M7 21l24 24M31 21 7 45" opacity=".95"/>
+<circle cx="19" cy="33" r="27" opacity=".45"/>
+</g>
+<text x="94" y="69" fill="#F4F7FB" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="5">LUMORA</text>
+</svg>
