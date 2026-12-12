@@ -1,9 +1,9 @@
-/* Edit these values after you create/connect your accounts. Never put secret API keys here. */
+/* Public website settings. Never put secret API keys here. */
 window.LUMORA_CONFIG = {
   brandName: "LUMORA",
-  provisionalBrand: true,
-  email: "YOUR_BUSINESS_EMAIL",
-  intakeUrl: "YOUR_TALLY_FORM_URL",
+  provisionalBrand: false,
+  email: "lumora.sales.team@gmail.com",
+  intakeUrl: "",
   bookingUrl: "",
-  showProvisionalNotice: true
+  showProvisionalNotice: false
 };
