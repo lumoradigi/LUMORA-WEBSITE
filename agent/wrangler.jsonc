@@ -3,5 +3,6 @@
   "name": "lumora-agent",
   "main": "src/index.js",
   "compatibility_date": "2026-12-11",
-  "keep_vars": true
+  "keep_vars": true,
+  "previews": {}
 }
