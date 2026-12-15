@@ -1,0 +1,2 @@
+GardenStudio AI first connected production build trigger.
+No runtime behavior changed.
